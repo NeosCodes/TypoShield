@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0-windows</TargetFramework>
+        <UseWindowsForms>true</UseWindowsForms>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <AssemblyName>TypoShieldV2</AssemblyName>
+        <RootNamespace>TypoShieldV2</RootNamespace>
+        <ApplicationIcon>typoshield.ico</ApplicationIcon>
+        <PublishSingleFile>true</PublishSingleFile>
+        <SelfContained>true</SelfContained>
+        <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+        <Version>2.0.0</Version>
+        <Description>System-weites Echtzeit-Rechtschreibprüfung für Windows</Description>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="WeCantSpell.Hunspell" Version="5.1.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Update="Dictionaries\de_DE.dic" CopyToOutputDirectory="Always" />
+        <None Update="Dictionaries\de_DE.aff" CopyToOutputDirectory="Always" />
+        <None Update="Dictionaries\en_US.dic" CopyToOutputDirectory="Always" />
+        <None Update="Dictionaries\en_US.aff" CopyToOutputDirectory="Always" />
+    </ItemGroup>
+
+</Project>
